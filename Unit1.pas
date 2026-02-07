@@ -5,7 +5,7 @@ unit Unit1;
 interface
 
 uses
-  Classes, SysUtils, Forms, Controls, Graphics, Dialogs, StdCtrls, ExtCtrls;
+  Classes, SysUtils, Forms, Controls, Graphics, Dialogs, StdCtrls, ExtCtrls, Unit2;
 
 type
 
@@ -21,6 +21,7 @@ type
     Edit3: TEdit;
     Label1: TLabel;
     Timer1: TTimer;
+    procedure CheckBox1Change(Sender: TObject);
   private
 
   public
@@ -34,4 +35,12 @@ implementation
 
 {$R *.lfm}
 
+{ TForm1 }
+
+procedure TForm1.CheckBox1Change(Sender: TObject);
+begin
+  if CheckBox1.Checked = true then Form2.Show;
+end;
+
 end.
+
