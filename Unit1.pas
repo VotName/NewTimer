@@ -5,7 +5,7 @@ unit Unit1;
 interface
 
 uses
-  Classes, SysUtils, Forms, Controls, Graphics, Dialogs, StdCtrls;
+  Classes, SysUtils, Forms, Controls, Graphics, Dialogs, StdCtrls, ExtCtrls;
 
 type
 
@@ -19,6 +19,8 @@ type
     Edit1: TEdit;
     Edit2: TEdit;
     Edit3: TEdit;
+    Label1: TLabel;
+    Timer1: TTimer;
   private
 
   public
@@ -33,4 +35,3 @@ implementation
 {$R *.lfm}
 
 end.
-
